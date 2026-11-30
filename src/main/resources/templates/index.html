@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Academy</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+
+<body>
+    <!-- Container for aside and main -->
+    <div class="container">
+        <!-- Aside Section (Navigation Bar) -->
+        <aside>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- Main Content -->
+        <main>
+            <h1>Welcome to the Our Digital Liabrary</h1>
+            <p>Here you will be able to borrow books - Check the Menu Below</p>
+            <p th:text="${message}">Let's get started</p>
+            <a th:href="@{/books/new}">Add A Book</a>
+            <a th:href="@{/registration}">Remove A Book</a>
+            <a th:href="@{/registration}">Modify A Book</a>
+            <a th:href="@{/registration}">Display All Books</a>
+            <a th:href="@{/registration}">Borrow A Book</a>
+            <a th:href="@{/registration}">Register as A Member</a>
+        </main>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span th:text="${#dates.format(#dates.createNow(), 'yyyy')}"></span></p>
+    </footer>
+</body>
+</html>
