@@ -40,6 +40,20 @@ public class BookViewController {
         return "books/form";
     }
 
+
+    /**
+     * Shows the blank add-book form.
+     *
+     * @param model holds the form-backing {@link Book}; untouched on a flash-redirect
+     *     from {@link #addBook}, which already populated the "message" attribute
+     * @return the add-book form view
+     */
+    @GetMapping("/list-books")
+    public String showAallBooks(Model model) {
+        model.addAttribute("books", libraryService.getAllBooks());
+        return "books/list";
+    }
+
     /**
      * Assigns the next available ID, stores the submitted book, and redirects back
      * to the form with a success message.
