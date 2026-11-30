@@ -3,39 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Add a Book</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            max-width: 480px;
-            margin: 40px auto;
-            color: #222;
-        }
-        h1 {
-            margin-bottom: 20px;
-        }
-        label {
-            display: block;
-            margin-top: 12px;
-            font-weight: bold;
-        }
-        input {
-            width: 100%;
-            padding: 6px;
-            margin-top: 4px;
-            box-sizing: border-box;
-        }
-        button {
-            margin-top: 20px;
-            padding: 8px 16px;
-        }
-        .message {
-            padding: 10px;
-            background-color: #e6f4ea;
-            color: #1e7e34;
-            border: 1px solid #c3e6cb;
-            border-radius: 4px;
-        }
-    </style>
+    <link rel="stylesheet" th:href="@{/css/form-style.css}">
 </head>
 <body>
     <h1>Add a Book</h1>
@@ -60,5 +28,6 @@
 
         <button type="submit">Add Book</button>
     </form>
+    <a th:href="@{/books/list-books}">View Books</a>
 </body>
 </html>
