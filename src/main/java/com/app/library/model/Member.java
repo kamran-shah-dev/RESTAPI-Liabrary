@@ -1,5 +1,10 @@
 package com.app.library.model;
 
+import org.jspecify.annotations.NonNull;
+import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.Size;
+
 import java.time.LocalDate;
 
 /**
@@ -15,8 +20,12 @@ public class Member {
     /** Client-supplied identifier used as the member map key. */
     private Long id;
     /** Member's full name. */
+    @NotEmpty (message = "Name is required")
+    @Size(min = 3, max = 50, message = "Enter full name withing 3 - 50 characters")
     private String name;
     /** Member's email address. */
+    @NotEmpty (message = "Email is required")
+    @Email(message = "Enter a valid email address")
     private String email;
     /** Member's contact phone number. */
     private String phoneNumber;
