@@ -20,7 +20,7 @@
             </tr>
         </thead>
         <tbody>
-            <tr th:each="book : ${books}">
+            <tr th:each="book : ${books}" th:style="'background-color: ' + (${book.availableCopies} > 3 ? 'yellow' : 'transparent');')">
                 <td th:text="${book.id}">Book ID</td>
                 <td th:text="${book.title}">Book TItle</td>
                 <td th:text="${book.author}">Book Author</td>
